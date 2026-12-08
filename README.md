@@ -51,33 +51,6 @@ flowchart LR
     K --> L[Clean Selected Files]
 ```
 
-The diagram shows the normal path through the tool. Library maintenance is optional and should only be used after reviewing the analysis results.
-
-## Release contents
-
-```text
-Distribution/
-├── README.md
-├── CHANGELOG.md
-├── .gitignore
-├── Images/
-│   ├── HOS_Material_Library_Manager_UI.png
-│   └── HOS_Material_Library_Thumbnails.png
-└── HDA/
-    └── HOS_Material_Library_Manager.hdalc
-```
-
-## Requirements
-
-- Houdini
-- USD material-library inputs suitable for the workflow
-- Karma for thumbnail rendering, where thumbnail generation is used
-- Optional: ODTools, only if you already use it for material-library synchronization
-
-The HDA does not require ODTools for its basic installation. ODTools synchronization is an optional workflow and has not been treated as a bundled dependency.
-
-Compatibility with other Houdini versions, Houdini Apprentice, Houdini Core, Houdini FX, other license types, or other renderers has not been verified. Treat those combinations as untested until checked in Houdini.
-
 ## Installation
 
 1. Start Houdini.
@@ -131,6 +104,3 @@ This distribution is released under the MIT License. See [LICENSE](LICENSE).
 
 The license applies only to content owned by the project author. It does not grant rights to Houdini, SideFX, ODTools, third-party libraries, or third-party material assets.
 
-## Status
-
-V2.2 has been tested with Houdini and Karma. Validate the asset in your target Houdini environment before production use. This README documents the release package and does not replace project-specific testing.
