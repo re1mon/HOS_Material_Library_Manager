@@ -12,6 +12,7 @@
 - Added repository ignore rules for HIP scenes, temporary files, and experimental copies.
 - Added the MIT License for project-owned release content.
 - Added a user-focused explanation of the tool's workflow benefits.
+- Expanded usage instructions to match the HDA's visible parameters and action buttons.
 
 ### Excluded from the release
 

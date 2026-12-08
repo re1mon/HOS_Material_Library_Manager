@@ -53,12 +53,25 @@ Compatibility with other Houdini versions, Houdini Apprentice, Houdini Core, Hou
 ## Basic usage
 
 1. Create a material-library manager node from the Houdini network editor's TAB menu.
-2. Set the material-library location and output locations using the parameters exposed by the installed asset.
-3. Configure the material discovery, validation, collection, and thumbnail options needed for the current project.
-4. Use Karma when generating thumbnails.
-5. Review the generated material and thumbnail outputs before synchronizing or deleting any source data.
+2. Set **Library Directory** to the root folder that contains the USD material library you want to process. Choose the library folder itself, not an entire drive.
+3. Configure the discovery settings:
+   - **Ignored Folders** adds one or more folders that should be skipped. Click the multiparm add button to create an **Ignore Folder #** entry, then choose the folder or enter a supported wildcard path.
+   - **Collection Depth** controls how deeply the asset searches for collection association files. It accepts values from `0` to `3`; start with the default value and increase it only when your library stores collections deeper in its folder structure.
+4. Generate thumbnails using the buttons on the asset:
+   - **Dirty All Work Items** marks the internal work items for recooking when you need to force a fresh run.
+   - **Generate Thumbnails** starts the thumbnail-generation workflow. The HDA uses the configured Houdini/Karma workflow internally; you do not need to launch a separate Karma process for this step.
+5. If you use ODTools, click **Synchronize Asset Library** after reviewing the library settings. This discovers eligible `OD_Thumbnail_Associations.txt` files, registers missing collections, and associates the generated thumbnails with the asset library.
+6. Review the results before using them in a project. Check the generated thumbnails, collection structure, and USD material files before synchronizing or cleaning anything.
 
-The exact parameter names and available controls are defined by the installed HDA version. Keep source material libraries backed up before running a large or destructive operation.
+### Optional library maintenance
+
+The **Library Maintenance** controls are separate from thumbnail generation:
+
+1. Enable **Remove RAT Files** and/or **Remove EXR Files** to select the file types for analysis.
+2. Click **Analyze Selected Files** and review the report.
+3. If the report is correct and the files are no longer needed, click **Clean Selected Files** to permanently remove the selected files.
+
+Keep an independent copy of the material library before using the maintenance controls. The exact results depend on the folder structure and files in the selected library.
 
 ## Optional ODTools synchronization
 
