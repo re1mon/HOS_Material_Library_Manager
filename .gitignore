@@ -3,12 +3,6 @@
 *.hiplc
 *.hipnc
 
-# Local HDA recovery copies.
-HDA/backup/
-**/backup/
-*.bak
-*.backup
-
 # Experimental or privacy-cleaned copies.
 *sanitized*
 *privacy-cleaned*

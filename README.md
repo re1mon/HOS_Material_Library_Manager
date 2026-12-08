@@ -2,7 +2,7 @@
 
 HOS Material Library Manager is a Houdini Digital Asset for organizing USD material-library workflows, including material discovery, validation, collection management, and thumbnail generation.
 
-This is the V2.2 distribution package. The package contains the tested HDA and release documentation only. Backups, HIP scenes, experimental copies, and development files are intentionally not part of the release payload.
+This is the V2.2 distribution package. The package contains the tested HDA and release documentation only. HIP scenes, experimental copies, and development files are intentionally not part of the release payload.
 
 ## Release contents
 
@@ -14,8 +14,6 @@ Distribution/
 └── HDA/
     └── HOS_Material_Library_Manager.hdalc
 ```
-
-The `HDA/backup/` directory may exist in the local working folder for recovery, but it is excluded from the release repository.
 
 ## Requirements and tested environment
 
@@ -35,8 +33,6 @@ Compatibility with other Houdini versions, Houdini Apprentice, Houdini Core, Hou
 3. Select `HDA/HOS_Material_Library_Manager.hdalc`.
 4. Choose the installation option appropriate for your Houdini environment.
 5. Accept the installation and refresh the operator list, or restart Houdini if the asset does not appear immediately.
-
-Do not install one of the files in `HDA/backup/`. Those files are recovery copies, not release builds.
 
 ## Basic usage
 
@@ -60,15 +56,15 @@ Some material-library cleanup or synchronization workflows can remove files perm
 
 - Work on a copy of the material library.
 - Confirm the source and output paths.
-- Keep an independent backup outside the release folder.
+- Keep an independent copy outside the release folder.
 - Test with a small sample first.
 - Inspect the resulting USD files and thumbnails before scaling up.
 
-The `HDA/backup/` directory is not a substitute for an independent project backup and is not part of the release package.
-
 ## License
 
-No license has been selected for this distribution. Do not assume that the repository grants redistribution, modification, or commercial-use rights until a license is explicitly added by the author.
+This distribution is released under the MIT License. See [LICENSE](LICENSE).
+
+The license applies only to content owned by the project author. It does not grant rights to Houdini, SideFX, ODTools, third-party libraries, or third-party material assets.
 
 ## Status
 
