@@ -4,17 +4,13 @@ HOS Material Library Manager is a Houdini Digital Asset that reads a USD materia
 
 After processing the library, it can organize the results into collections, synchronize those collections and thumbnails with ODTools, and provide optional maintenance controls for related RAT and EXR files.
 
-## The tool at a glance
-
-This is the HOS Material Library Manager interface inside Houdini. The main controls keep the workflow in one place: choose the library, define exclusions, set the collection depth, generate thumbnails, synchronize the asset library, and optionally run maintenance checks.
-
 ![HOS Material Library Manager interface](Images/HOS_Material_Library_Manager_UI.png)
 
 ## The result
 
 The goal is a material library that is easier to browse visually. Instead of opening files one by one to remember what they contain, artists can scan the generated previews and choose a useful starting point for look development.
 
-![Material library thumbnail capture](Images/HOS_Material_Library_Thumbnails.png)
+![Material library thumbnail capture](Images/HOS_Material_Library_Thumbnails.gif)
 
 ## Why use it?
 
@@ -31,25 +27,6 @@ In practical terms, it can help you:
 - give artists a clearer visual starting point when choosing materials.
 
 The intended workflow is simple: inspect the library, process it, review the results, and then decide whether to synchronize or use the outputs in a project. It supports the workflow; it does not replace checking the generated USD files or maintaining project backups.
-
-## Workflow at a glance
-
-```mermaid
-flowchart LR
-    A[USD Material Library] --> B[Library Directory]
-    B --> C[Ignored Folders]
-    C --> D[Collection Depth]
-    D --> E[Generate Thumbnails]
-    E --> F{Use ODTools?}
-    F -->|Yes| G[Synchronize Asset Library]
-    F -->|No| H[Review Results]
-    G --> H
-
-    H --> I[Optional Maintenance]
-    I --> J[Remove RAT / EXR]
-    J --> K[Analyze Selected Files]
-    K --> L[Clean Selected Files]
-```
 
 ## Installation
 
