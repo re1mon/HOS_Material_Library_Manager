@@ -4,6 +4,18 @@ HOS Material Library Manager is a Houdini Digital Asset for organizing USD mater
 
 This is the V2.2 distribution package. The package contains the tested HDA and release documentation only. HIP scenes, experimental copies, and development files are intentionally not part of the release payload.
 
+## The tool at a glance
+
+This is the HOS Material Library Manager interface inside Houdini. The main controls keep the workflow in one place: choose the library, define exclusions, set the collection depth, generate thumbnails, synchronize the asset library, and optionally run maintenance checks.
+
+![HOS Material Library Manager interface](Images/HOS_Material_Library_Manager_UI.png)
+
+## The result
+
+The goal is a material library that is easier to browse visually. Instead of opening files one by one to remember what they contain, artists can scan the generated previews and choose a useful starting point for look development.
+
+![Material library thumbnail capture](Images/HOS_Material_Library_Thumbnails.png)
+
 ## Why use it?
 
 A material library is only useful when artists can quickly find the right material and understand what they are looking at. As a library grows, checking USD files, keeping collections organized, and creating previews can become repetitive work that is easy to do inconsistently.
@@ -20,6 +32,27 @@ In practical terms, it can help you:
 
 The intended workflow is simple: inspect the library, process it, review the results, and then decide whether to synchronize or use the outputs in a project. It supports the workflow; it does not replace checking the generated USD files or maintaining project backups.
 
+## Workflow at a glance
+
+```mermaid
+flowchart LR
+    A[USD Material Library] --> B[Library Directory]
+    B --> C[Ignored Folders]
+    C --> D[Collection Depth]
+    D --> E[Generate Thumbnails]
+    E --> F{Use ODTools?}
+    F -->|Yes| G[Synchronize Asset Library]
+    F -->|No| H[Review Results]
+    G --> H
+
+    H --> I[Optional Maintenance]
+    I --> J[Remove RAT / EXR]
+    J --> K[Analyze Selected Files]
+    K --> L[Clean Selected Files]
+```
+
+The diagram shows the normal path through the tool. Library maintenance is optional and should only be used after reviewing the analysis results.
+
 ## Release contents
 
 ```text
@@ -27,6 +60,9 @@ Distribution/
 ├── README.md
 ├── CHANGELOG.md
 ├── .gitignore
+├── Images/
+│   ├── HOS_Material_Library_Manager_UI.png
+│   └── HOS_Material_Library_Thumbnails.png
 └── HDA/
     └── HOS_Material_Library_Manager.hdalc
 ```
