@@ -49,6 +49,8 @@ The intended workflow is simple: inspect the library, process it, review the res
 5. If you use ODTools, click **Synchronize Asset Library** after reviewing the library settings. This discovers eligible `OD_Thumbnail_Associations.txt` files, registers missing collections, and associates the generated thumbnails with the asset library.
 6. Review the results before using them in a project. Check the generated thumbnails, collection structure, and USD material files before synchronizing or cleaning anything.
 
+The thumbnail render scene is intentionally simple. If you want different preview geometry, camera, lighting, or render settings, you can edit the tool in Houdini and customize that scene for your workflow. Save a separate copy before making changes, and validate the resulting thumbnails afterward.
+
 ### Optional library maintenance
 
 The **Library Maintenance** controls are separate from thumbnail generation:
