@@ -1,6 +1,8 @@
 # HOS Material Library Manager
 
-HOS Material Library Manager is a Houdini Digital Asset for organizing USD material-library workflows, including material discovery, validation, collection management, and thumbnail generation.
+HOS Material Library Manager is a Houdini Digital Asset that reads a USD material library and its associated material and thumbnail references. It scans the library, finds the material assets, and generates visual previews so artists can browse the collection instead of opening USD files one by one.
+
+After processing the library, it can organize the results into collections, synchronize those collections and thumbnails with ODTools, and provide optional maintenance controls for related RAT and EXR files.
 
 ## The tool at a glance
 
