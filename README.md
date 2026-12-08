@@ -4,6 +4,22 @@ HOS Material Library Manager is a Houdini Digital Asset for organizing USD mater
 
 This is the V2.2 distribution package. The package contains the tested HDA and release documentation only. HIP scenes, experimental copies, and development files are intentionally not part of the release payload.
 
+## Why use it?
+
+A material library is only useful when artists can quickly find the right material and understand what they are looking at. As a library grows, checking USD files, keeping collections organized, and creating previews can become repetitive work that is easy to do inconsistently.
+
+HOS Material Library Manager gives that work a repeatable place inside Houdini. You point it at the material-library workflow, let it help discover and validate the available USD materials, organize the results, and generate thumbnails for easier browsing.
+
+In practical terms, it can help you:
+
+- understand what material assets are available in a library;
+- identify materials that need attention before they reach a look-development or Solaris workflow;
+- keep material collections and thumbnail previews organized;
+- reduce repeated manual setup when a library changes; and
+- give artists a clearer visual starting point when choosing materials.
+
+The intended workflow is simple: inspect the library, process it, review the results, and then decide whether to synchronize or use the outputs in a project. It supports the workflow; it does not replace checking the generated USD files or maintaining project backups.
+
 ## Release contents
 
 ```text
