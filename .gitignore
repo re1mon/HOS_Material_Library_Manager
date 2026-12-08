@@ -1,0 +1,32 @@
+# Houdini scene files are project/test material, not release assets.
+*.hip
+*.hiplc
+*.hipnc
+
+# Local HDA recovery copies.
+HDA/backup/
+**/backup/
+*.bak
+*.backup
+
+# Experimental or privacy-cleaned copies.
+*sanitized*
+*privacy-cleaned*
+*clean*
+*experimental*
+
+# Houdini and operating-system noise.
+.houdini/
+*.tmp
+*.temp
+*.log
+Thumbs.db
+Desktop.ini
+
+# Local editor and test output.
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+test_output/
+preview_output/
