@@ -14,13 +14,6 @@
 - Added a user-focused explanation of the tool's workflow benefits.
 - Expanded usage instructions to match the HDA's visible parameters and action buttons.
 
-### Excluded from the release
-
-- HIP/HIPLC scene files
-- Experimental or sanitized copies
-- Development and source files outside the Distribution package
-- Third-party tools, libraries, or material assets
-
 ### Verification note
 
 The tested HDA is preserved unchanged. Validate compatibility with your Houdini version and license configuration before use.
