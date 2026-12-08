@@ -15,9 +15,9 @@ Distribution/
     └── HOS_Material_Library_Manager.hdalc
 ```
 
-## Requirements and tested environment
+## Requirements
 
-- Houdini 22.0.466 Indie — tested environment
+- Houdini
 - USD material-library inputs suitable for the workflow
 - Karma for thumbnail rendering, where thumbnail generation is used
 - Optional: ODTools, only if you already use it for material-library synchronization
@@ -28,7 +28,7 @@ Compatibility with other Houdini versions, Houdini Apprentice, Houdini Core, Hou
 
 ## Installation
 
-1. Start Houdini 22.0.466 Indie.
+1. Start Houdini.
 2. Open **Assets > Install Asset Library**.
 3. Select `HDA/HOS_Material_Library_Manager.hdalc`.
 4. Choose the installation option appropriate for your Houdini environment.
@@ -68,4 +68,4 @@ The license applies only to content owned by the project author. It does not gra
 
 ## Status
 
-V2.2 has been tested in Houdini 22.0.466 Indie with Karma. Compatibility outside that environment remains untested. This README documents the release package and does not replace validation in the target Houdini project.
+V2.2 has been tested with Houdini and Karma. Validate the asset in your target Houdini environment before production use. This README documents the release package and does not replace project-specific testing.

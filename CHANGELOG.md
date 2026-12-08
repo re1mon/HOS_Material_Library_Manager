@@ -6,7 +6,7 @@
 
 - Prepared the distributable package around the tested `HOS_Material_Library_Manager.hdalc`.
 - Added installation and basic usage documentation.
-- Documented the Houdini 22.0.466 Indie and Karma test environment.
+- Documented the Houdini and Karma workflow.
 - Documented ODTools synchronization as optional and not bundled.
 - Documented compatibility limits and permanent deletion risks.
 - Added repository ignore rules for HIP scenes, temporary files, and experimental copies.
@@ -21,4 +21,4 @@
 
 ### Verification note
 
-The tested HDA is preserved unchanged. Compatibility with Houdini versions and license configurations other than the tested Houdini 22.0.466 Indie environment has not been verified.
+The tested HDA is preserved unchanged. Validate compatibility with your Houdini version and license configuration before use.
